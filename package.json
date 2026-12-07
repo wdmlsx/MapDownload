@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@vicons/ionicons5": "^0.12.0",
-    "@vitejs/plugin-vue": "1.10.0",
+    "@vitejs/plugin-vue": "6.1.1",
     "cross-env": "7.0.3",
     "electron": "16.0.1",
     "electron-builder": "22.14.5",
@@ -39,7 +39,7 @@
     "playwright": "1.16.3",
     "sass": "^1.45.0",
     "vfonts": "^0.0.3",
-    "vite": "2.6.14"
+    "vite": "8.4.1"
   },
   "dependencies": {
     "@turf/boolean-contains": "^6.5.0",
